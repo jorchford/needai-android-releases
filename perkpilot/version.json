@@ -22,7 +22,8 @@
   "sizeBytes": 3979322,
   "sha256": "adc16a636e77c1195f0ce76ded97ad8d0b35aaa6bb90c7d935dcc7bc72e9ad78",
   "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
-  "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/perkpilot-v1.0.0-direct-release.apk",
+  "url_cn": "https://apk.needai.top/android/perkpilot-v1.0.0-direct-release.apk",
+  "url_cn_backup": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/perkpilot-v1.0.0-direct-release.apk",
   "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/perkpilot-v1.0.0-direct-release.apk",
   "downloadPage": "https://www.needai.top/android/perkpilot",
   "versionUrl": "https://www.needai.top/downloads/android/perkpilot/version.json",
@@ -32,5 +33,5 @@
   "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
   "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
   "forceUpdate": false,
-  "updatedAt": "2026-12-31T16:52:52Z"
+  "updatedAt": "2026-12-31T17:23:54Z"
 }

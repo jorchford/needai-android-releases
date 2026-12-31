@@ -22,7 +22,8 @@
   "sizeBytes": 3866264,
   "sha256": "46f5b2c125dcb9043a00775086e25953cc726b6304e9de6a63b317aa2c5021a9",
   "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
-  "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/iscan-v1.1.0-direct-release.apk",
+  "url_cn": "https://apk.needai.top/android/iscan-v1.1.0-direct-release.apk",
+  "url_cn_backup": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/iscan-v1.1.0-direct-release.apk",
   "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/iscan-v1.1.0-direct-release.apk",
   "downloadPage": "https://www.needai.top/android/iscan",
   "versionUrl": "https://www.needai.top/downloads/android/iscan/version.json",
@@ -32,5 +33,5 @@
   "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
   "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
   "forceUpdate": false,
-  "updatedAt": "2026-12-31T16:52:52Z"
+  "updatedAt": "2026-12-31T17:23:54Z"
 }
