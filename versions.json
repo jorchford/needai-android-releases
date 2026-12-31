@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:15:23Z",
+  "generatedAt": "2026-12-31T16:52:52Z",
   "releaseTag": "v1.1.0",
   "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
   "supportedLanguages": [
@@ -40,7 +40,6 @@
       "sha256": "e3d97f079d56220405799e1dad24ca56c2849086fb30cef97cae13de95b6c3c1",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/idays-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/idays-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/idays-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/idays",
       "versionUrl": "https://www.needai.top/downloads/android/idays/version.json",
@@ -50,7 +49,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "iscan": {
       "schemaVersion": 2,
@@ -77,7 +76,6 @@
       "sha256": "46f5b2c125dcb9043a00775086e25953cc726b6304e9de6a63b317aa2c5021a9",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/iscan-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/iscan-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/iscan-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/iscan",
       "versionUrl": "https://www.needai.top/downloads/android/iscan/version.json",
@@ -87,7 +85,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "somni": {
       "schemaVersion": 2,
@@ -114,7 +112,6 @@
       "sha256": "ad7b0e6fba67f77947ec7a51f8e91659f1a1b70f049c30f13c989b3d6df8bf27",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/somni-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/somni-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/somni-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/somni",
       "versionUrl": "https://www.needai.top/downloads/android/somni/version.json",
@@ -124,7 +121,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "privatranslate": {
       "schemaVersion": 2,
@@ -151,7 +148,6 @@
       "sha256": "51d6055d577d15cbc26c50421a18caf3e3215b9132e6aa6da689258c2e7a9ef8",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/privatranslate-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/privatranslate-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/privatranslate-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/privatranslate",
       "versionUrl": "https://www.needai.top/downloads/android/privatranslate/version.json",
@@ -161,7 +157,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "audtime": {
       "schemaVersion": 2,
@@ -188,7 +184,6 @@
       "sha256": "a99bbe93abc8d53626af59dbecf46eab0c115d86cbdbef5a425887dcf20cf1b7",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/audtime-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/audtime-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/audtime-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/audtime",
       "versionUrl": "https://www.needai.top/downloads/android/audtime/version.json",
@@ -198,7 +193,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "ifilemanager": {
       "schemaVersion": 2,
@@ -225,7 +220,6 @@
       "sha256": "bff78fe21fef9d3e05a409c429abfe3378b7a814e76efd3f1f8c0d0cf634127f",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/ifilemanager-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/ifilemanager-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/ifilemanager-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/ifilemanager",
       "versionUrl": "https://www.needai.top/downloads/android/ifilemanager/version.json",
@@ -235,7 +229,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "sumpad": {
       "schemaVersion": 2,
@@ -262,7 +256,6 @@
       "sha256": "fd0eae07960eae97a69b083c54c22ed67a6d1b808431427f36889f3009f65413",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/sumpad-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/sumpad-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/sumpad-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/sumpad",
       "versionUrl": "https://www.needai.top/downloads/android/sumpad/version.json",
@@ -272,7 +265,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "qicprint": {
       "schemaVersion": 2,
@@ -299,7 +292,6 @@
       "sha256": "67c0dd71a135f811721334411198c7cced187fd82405b947c654480ea7e41ef7",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/qicprint-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/qicprint-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/qicprint-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/qicprint",
       "versionUrl": "https://www.needai.top/downloads/android/qicprint/version.json",
@@ -309,7 +301,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "parkcast": {
       "schemaVersion": 2,
@@ -336,7 +328,6 @@
       "sha256": "399c07649e0bc4e314bd067ec1f095b4e3d7ec152f65001d54955dca45ab73c7",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/parkcast-iptv-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/parkcast-iptv-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/parkcast-iptv-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/parkcast",
       "versionUrl": "https://www.needai.top/downloads/android/parkcast/version.json",
@@ -346,7 +337,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "soundproof": {
       "schemaVersion": 2,
@@ -373,7 +364,6 @@
       "sha256": "c81b190c37a1e8341596c35d364c9cd1e561c9c2eb2cf4f126a929faeac3b3f2",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/soundproof-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/soundproof-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/soundproof-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/soundproof",
       "versionUrl": "https://www.needai.top/downloads/android/soundproof/version.json",
@@ -383,7 +373,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "peakpass": {
       "schemaVersion": 2,
@@ -410,7 +400,6 @@
       "sha256": "260a1b0ca0aa79dfae0c2845aa1f3c3d219567e7b8cd9be330c5aef16be16b8f",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/peakpass-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/peakpass-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/peakpass-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/peakpass",
       "versionUrl": "https://www.needai.top/downloads/android/peakpass/version.json",
@@ -420,7 +409,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "puffless": {
       "schemaVersion": 2,
@@ -447,7 +436,6 @@
       "sha256": "709119fa4fd7767f725548b912ab0a755ca4a1cff2f1b22ddebe164f0f90973e",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/puffless-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/puffless-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/puffless-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/puffless",
       "versionUrl": "https://www.needai.top/downloads/android/puffless/version.json",
@@ -457,7 +445,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "stitchflow": {
       "schemaVersion": 2,
@@ -484,7 +472,6 @@
       "sha256": "7f6b7aef6fb6397be87b3b444d5f0ad000d3da2a0ccacd24eff7a3c4b02c6c99",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/stitchflow-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/stitchflow-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/stitchflow-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/stitchflow",
       "versionUrl": "https://www.needai.top/downloads/android/stitchflow/version.json",
@@ -494,7 +481,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "tablenight": {
       "schemaVersion": 2,
@@ -521,7 +508,6 @@
       "sha256": "09d7d15381176e60fcd80165db5170dd3ccabc77f6523f2c0242bd56092e444e",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/tablenight-v1.1.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/tablenight-v1.1.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/tablenight-v1.1.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/tablenight",
       "versionUrl": "https://www.needai.top/downloads/android/tablenight/version.json",
@@ -531,7 +517,7 @@
       "releaseNotesZh": "重磅升级：新增完整 8 国语言支持、每包独立 version.json 自动检查更新，以及 NeedAI 自家广告推荐与官网更多应用直达（Pro 永久去广告）。",
       "releaseNotesEn": "Major update: full 8-language support, dedicated per-APK version.json auto-update checks, and NeedAI self-hosted ads & More Apps showcase (zero ads for Pro).",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "stagescore": {
       "schemaVersion": 2,
@@ -558,7 +544,6 @@
       "sha256": "b488c4336697a27e4214d49e8c061f30a8a732d404333904960bd4a6de8455ab",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/stagescore-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/stagescore-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/stagescore-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/stagescore",
       "versionUrl": "https://www.needai.top/downloads/android/stagescore/version.json",
@@ -568,7 +553,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "skyframe": {
       "schemaVersion": 2,
@@ -595,7 +580,6 @@
       "sha256": "e58142c0142314a81004aac11791f6ad876789477c78a20f3e2977267c7d2999",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/skyframe-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/skyframe-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/skyframe-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/skyframe",
       "versionUrl": "https://www.needai.top/downloads/android/skyframe/version.json",
@@ -605,7 +589,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "perkpilot": {
       "schemaVersion": 2,
@@ -632,7 +616,6 @@
       "sha256": "adc16a636e77c1195f0ce76ded97ad8d0b35aaa6bb90c7d935dcc7bc72e9ad78",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/perkpilot-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/perkpilot-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/perkpilot-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/perkpilot",
       "versionUrl": "https://www.needai.top/downloads/android/perkpilot/version.json",
@@ -642,7 +625,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "symplog": {
       "schemaVersion": 2,
@@ -669,7 +652,6 @@
       "sha256": "7d23766372d9216dfbd3f4b2055c8b43e86f1657cd4ac29dea10cae17341e8d1",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/symplog-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/symplog-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/symplog-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/symplog",
       "versionUrl": "https://www.needai.top/downloads/android/symplog/version.json",
@@ -679,7 +661,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "steelcraft": {
       "schemaVersion": 2,
@@ -706,7 +688,6 @@
       "sha256": "2f4bd68a2b01efc4a4d85f701aede6bcfa13f1663406de9e3b6f6db77a5fe839",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/steelcraft-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/steelcraft-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/steelcraft-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/steelcraft",
       "versionUrl": "https://www.needai.top/downloads/android/steelcraft/version.json",
@@ -716,7 +697,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "aerolog": {
       "schemaVersion": 2,
@@ -743,7 +724,6 @@
       "sha256": "9f0ed16e5a03b251f634835a32f204f945a840b5f3ff1682193a378796346329",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/aerolog-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/aerolog-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/aerolog-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/aerolog",
       "versionUrl": "https://www.needai.top/downloads/android/aerolog/version.json",
@@ -753,7 +733,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "nova": {
       "schemaVersion": 2,
@@ -780,7 +760,6 @@
       "sha256": "8c5259c7c852b441258215e41fde21f5d194e23c12dc05b24603d8ba383330c3",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/nova-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/nova-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/nova-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/nova",
       "versionUrl": "https://www.needai.top/downloads/android/nova/version.json",
@@ -790,7 +769,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "pocketai": {
       "schemaVersion": 2,
@@ -817,7 +796,6 @@
       "sha256": "a5165af123d54c16308035112ef58b77fcc30c33f75fe0a797a35c5e20b1d9d8",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/pocketai-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/pocketai-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/pocketai-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/pocketai",
       "versionUrl": "https://www.needai.top/downloads/android/pocketai/version.json",
@@ -827,7 +805,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     },
     "remphone": {
       "schemaVersion": 2,
@@ -854,7 +832,6 @@
       "sha256": "f37d9e12278af1008d1157044392c89f6a6b6410a4f7578883192f62101a7153",
       "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
       "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/remphone-v1.0.0-direct-release.apk",
-      "url_cn_backup": "https://www.needai.top/downloads/android/remphone-v1.0.0-direct-release.apk",
       "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/remphone-v1.0.0-direct-release.apk",
       "downloadPage": "https://www.needai.top/android/remphone",
       "versionUrl": "https://www.needai.top/downloads/android/remphone/version.json",
@@ -864,7 +841,7 @@
       "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
       "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
       "forceUpdate": false,
-      "updatedAt": "2026-12-31T09:15:23Z"
+      "updatedAt": "2026-12-31T16:52:52Z"
     }
   }
 }

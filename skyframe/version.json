@@ -23,7 +23,6 @@
   "sha256": "e58142c0142314a81004aac11791f6ad876789477c78a20f3e2977267c7d2999",
   "signingCertSha256": "45:EB:C1:48:C9:5E:AC:D2:C2:A4:1A:F4:35:42:6F:61:E4:BE:86:42:93:32:29:A9:E0:8F:5C:D2:01:EE:4C:EF",
   "url_cn": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/skyframe-v1.0.0-direct-release.apk",
-  "url_cn_backup": "https://www.needai.top/downloads/android/skyframe-v1.0.0-direct-release.apk",
   "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/skyframe-v1.0.0-direct-release.apk",
   "downloadPage": "https://www.needai.top/android/skyframe",
   "versionUrl": "https://www.needai.top/downloads/android/skyframe/version.json",
@@ -33,5 +32,5 @@
   "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
   "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
   "forceUpdate": false,
-  "updatedAt": "2026-12-31T09:15:23Z"
+  "updatedAt": "2026-12-31T16:52:52Z"
 }
