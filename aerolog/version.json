@@ -25,6 +25,9 @@
   "url_cn": "https://apk.needai.top/android/aerolog-v1.0.0-direct-release.apk",
   "url_cn_backup": "https://gitee.com/jorchford/needai-android-releases/releases/download/v1.1.0/aerolog-v1.0.0-direct-release.apk",
   "url_global": "https://github.com/jorchford/needai-android-releases/releases/download/v1.1.0/aerolog-v1.0.0-direct-release.apk",
+  "url_gdrive": "https://drive.google.com/uc?export=download&id=1O47ex1OXn0DooD39HKOHwsDAYeylqXBn",
+  "url_gdrive_view": "https://drive.google.com/file/d/1O47ex1OXn0DooD39HKOHwsDAYeylqXBn/view?usp=sharing",
+  "gdriveFolderUrl": "https://drive.google.com/drive/folders/103F-tmtWzyFtN76ZZiItssXOCHwVO_4b?usp=sharing",
   "downloadPage": "https://www.needai.top/android/aerolog",
   "versionUrl": "https://www.needai.top/downloads/android/aerolog/version.json",
   "adsApi": "https://www.needai.top/api/ads?app_id=aerolog&platform=android&placement=banner",
@@ -33,5 +36,5 @@
   "releaseNotesZh": "官方 RSA-2048 正式签名直装版，内置 8 国语言、每包独立 version.json 自动检查更新、NeedAI 自家广告与爱发电/Creem 永久 Pro 去广告。",
   "releaseNotesEn": "Official signed direct-release build with 8 languages, per-APK version.json auto-update checks, NeedAI self-hosted ads, and lifetime Pro ad-removal via Afdian & Creem.",
   "forceUpdate": false,
-  "updatedAt": "2026-12-31T17:23:54Z"
+  "updatedAt": "2027-01-01T01:02:02Z"
 }
